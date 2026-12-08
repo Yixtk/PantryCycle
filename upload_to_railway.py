@@ -21,7 +21,7 @@ DATABASE_URL = os.getenv('DATABASE_URL')  # PostgreSQL format: postgresql://user
 # Method 2: Manual configuration (if environment variable is not available)
 # Using caboose.proxy.rlwy.net database
 if not DATABASE_URL:
-    DATABASE_URL = "postgresql://postgres:zuuLhISPQdEATGIoOSPyQoaBptNQufoq@caboose.proxy.rlwy.net:30953/railway"
+    DATABASE_URL = os.environ["DATABASE_URL"]
 
 # ============================================
 # Configuration Check
