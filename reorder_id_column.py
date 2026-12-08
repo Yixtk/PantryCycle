@@ -1,3 +1,4 @@
+import os
 """
 Reorder database table to move id column to the first position
 """
@@ -5,7 +6,7 @@ Reorder database table to move id column to the first position
 from sqlalchemy import create_engine, text
 import sys
 
-DATABASE_URL = 'postgresql://postgres:zuuLhISPQdEATGIoOSPyQoaBptNQufoq@caboose.proxy.rlwy.net:30953/railway'
+DATABASE_URL = os.environ["DATABASE_URL"]
 
 print('=' * 60)
 print('Reorder database table to move id column to the first position')
